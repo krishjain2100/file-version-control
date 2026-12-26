@@ -1,0 +1,49 @@
+Program Started: Type 'END' to finish.
+> --- Most Recently Modified Files ---
+There are less than 1 files
+> --- Files with largest version count ---
+There are less than 1 files
+> Success: File 'a.txt' was created.
+> Success: File 'b.txt' was created.
+> Success: File 'c.txt' was created.
+> Success: File 'd.txt' was created.
+> --- Most Recently Modified Files ---
+Name: d.txt
+Name: c.txt
+> Success: Appended content to file 'a.txt'.
+> --- Most Recently Modified Files ---
+Name: a.txt
+Name: d.txt
+Name: c.txt
+Name: b.txt
+> Error: The active version is already a Snapshot.
+> Success: File 'c.txt' was updated.
+> Success: Snapshot created for file 'c.txt' with message: 'one'.
+> Success: File 'c.txt' was updated.
+> Success: Appended content to file 'd.txt'.
+> --- Files with largest version count ---
+Name: c.txt, Total Versions: 3
+Name: a.txt, Total Versions: 2
+> --- Files with largest version count ---
+Name: c.txt, Total Versions: 3
+Name: a.txt, Total Versions: 2
+Name: d.txt, Total Versions: 2
+Name: b.txt, Total Versions: 1
+> --- Files with largest version count ---
+Name: c.txt, Total Versions: 3
+Name: a.txt, Total Versions: 2
+Name: d.txt, Total Versions: 2
+Name: b.txt, Total Versions: 1
+> --- Reading file 'a.txt' ---
+x
+> Success: Rolled back to previous version for file 'a.txt'.
+> --- Most Recently Modified Files ---
+Name: d.txt
+Name: c.txt
+> --- Most Recently Modified Files ---
+Name: d.txt
+Name: c.txt
+Name: a.txt
+Name: b.txt
+There are less than 9 files
+> Program End

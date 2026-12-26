@@ -1,0 +1,18 @@
+Program Started: Type 'END' to finish.
+> Success: File 'notes.txt' was created.
+> --- Reading file 'notes.txt' ---
+
+> Success: Appended content to file 'notes.txt'.
+> Success: Appended content to file 'notes.txt'.
+> --- Reading file 'notes.txt' ---
+Hello, world
+> Success: File 'notes.txt' was updated.
+> --- Reading file 'notes.txt' ---
+Goodbye
+> Success: Appended content to file 'notes.txt'.
+> --- Reading file 'notes.txt' ---
+Goodbye (one space more)
+> Success: Appended content to file 'notes.txt'.
+> --- Reading file 'notes.txt' ---
+Goodbye (one space more)
+> Program End

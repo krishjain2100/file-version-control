@@ -1,0 +1,29 @@
+Program Started: Type 'END' to finish.
+> Success: File 'plan.txt' was created.
+> Success: File 'plan.txt' was updated.
+> Success: Snapshot created for file 'plan.txt' with message: 'Idea 1'.
+> Success: File 'plan.txt' was updated.
+> Success: Snapshot created for file 'plan.txt' with message: 'Idea 2'.
+> --- History for file: plan.txt ---
+ID: 2, Snapshot Timestamp: TIME, Message: Idea 2
+ID: 1, Snapshot Timestamp: TIME, Message: Idea 1
+ID: 0, Snapshot Timestamp: TIME, Message: Initial Snapshot
+> Success: Rolled back to previous version for file 'plan.txt'.
+> --- Reading file 'plan.txt' ---
+first idea
+> Success: File 'plan.txt' was updated.
+> Success: Snapshot created for file 'plan.txt' with message: 'Idea 3, from idea 1'.
+> --- History for file: plan.txt ---
+ID: 3, Snapshot Timestamp: TIME, Message: Idea 3, from idea 1
+ID: 1, Snapshot Timestamp: TIME, Message: Idea 1
+ID: 0, Snapshot Timestamp: TIME, Message: Initial Snapshot
+> Success: Rolled back file 'plan.txt' to version ID 2.
+> --- Reading file 'plan.txt' ---
+second idea
+> Success: Rolled back to previous version for file 'plan.txt'.
+> Success: Rolled back to previous version for file 'plan.txt'.
+> --- Reading file 'plan.txt' ---
+
+> --- History for file: plan.txt ---
+ID: 0, Snapshot Timestamp: TIME, Message: Initial Snapshot
+> Program End

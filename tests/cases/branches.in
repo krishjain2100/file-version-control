@@ -1,0 +1,18 @@
+CREATE plan.txt
+UPDATE plan.txt first idea
+SNAPSHOT plan.txt Idea 1
+UPDATE plan.txt second idea
+SNAPSHOT plan.txt Idea 2
+HISTORY plan.txt
+ROLLBACK plan.txt
+READ plan.txt
+UPDATE plan.txt third idea
+SNAPSHOT plan.txt Idea 3, from idea 1
+HISTORY plan.txt
+ROLLBACK plan.txt 2
+READ plan.txt
+ROLLBACK plan.txt
+ROLLBACK plan.txt
+READ plan.txt
+HISTORY plan.txt
+END

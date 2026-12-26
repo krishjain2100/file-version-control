@@ -1,0 +1,26 @@
+
+NONSENSE
+create a.txt
+CREATE
+READ missing.txt
+CREATE a.txt
+CREATE a.txt
+INSERT a.txt
+UPDATE a.txt
+SNAPSHOT a.txt
+SNAPSHOT a.txt already one
+SNAPSHOT missing.txt message
+ROLLBACK
+ROLLBACK a.txt
+ROLLBACK a.txt 1
+ROLLBACK a.txt -1
+ROLLBACK a.txt one
+ROLLBACK a.txt 99999999999
+ROLLBACK missing.txt
+HISTORY missing.txt
+RECENT_FILES
+RECENT_FILES 0
+RECENT_FILES many
+BIGGEST_TREES -3
+END
+READ a.txt

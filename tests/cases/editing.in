@@ -1,0 +1,12 @@
+CREATE notes.txt
+READ notes.txt
+INSERT notes.txt Hello
+INSERT notes.txt , world
+READ notes.txt
+UPDATE notes.txt Goodbye
+READ notes.txt
+INSERT notes.txt  (one space more)
+READ notes.txt extra words are ignored
+INSERT notes.txt 
+READ notes.txt
+END

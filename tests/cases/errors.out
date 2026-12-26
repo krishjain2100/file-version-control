@@ -1,0 +1,25 @@
+Program Started: Type 'END' to finish.
+> > Error: Invalid command or insufficient arguments.
+> Error: Invalid command or insufficient arguments.
+> Error: Invalid command or insufficient arguments.
+> Error: File 'missing.txt' not found.
+> Success: File 'a.txt' was created.
+> Error: File with name 'a.txt' already exists.
+> Error: Invalid command or insufficient arguments.
+> Error: Invalid command or insufficient arguments.
+> Error: Invalid command or insufficient arguments.
+> Error: The active version is already a Snapshot.
+> Error: File 'missing.txt' not found.
+> Error: Invalid command or insufficient arguments.
+> Error: No previous version to rollback to for file 'a.txt'.
+> Error: Version ID 1 not found for file 'a.txt'.
+> Error: Version ID -1 not found for file 'a.txt'.
+> Error: Invalid Version ID format.
+> Error: Invalid Version ID format.
+> Error: File 'missing.txt' not found.
+> Error: File 'missing.txt' not found.
+> Error: Invalid command or insufficient arguments.
+> Error: Number of files must be positive.
+> Error: Number of files must be a whole number.
+> Error: Number of files must be positive.
+> Program End
